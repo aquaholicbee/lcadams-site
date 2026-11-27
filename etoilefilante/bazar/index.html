@@ -15,10 +15,41 @@ button{border:0;border-radius:10px;padding:12px 18px;font:inherit;font-weight:70
 @media(max-width:650px){.grid{grid-template-columns:1fr}}
 </style></head>
 <body>
-<header class="hero"><div><small>ÉTOILE FILANTE</small><h1>Bazar</h1><p><strong>📅 Date confirmée : vendredi 11 décembre 2026</strong></p><p>Le bazar prend beaucoup de petites et grandes contributions. Dites-nous simplement ce qui pourrait vous intéresser — ce formulaire sert à mesurer l’intérêt, pas à vous engager à un horaire précis.</p></div></header>
+<header class="hero"><div><small>ÉTOILE FILANTE</small><h1>Bazar</h1><p><strong>📅 Date confirmée : vendredi 11 décembre 2026</strong></p><p>Un bazar préparé avec les enfants, où chaque famille a sa place. Les fonds amassés soutiendront la bibliothèque de l’école.</p></div></header>
 <main>
 <p><a href="/etoilefilante/">← Espace parents</a></p>
-<section class="card"><h2>Le coin des créateurs</h2><p>Matériel recherché, prêts et dons, idées de créations et les patates en liberté!</p><p><a href="./createurs/">Découvrir le coin des créateurs →</a></p></section><form id="bazarForm">
+<section class="card" id="participer">
+<h2>Chaque petit coup de main compte</h2>
+<p>On travaille fort avec vos enfants pour préparer un bazar où tout le monde se sent à sa place et peut participer à sa façon. Aucune contribution n’est trop petite : trois pots de confiture, <a href="./createurs/">une seule patate au crochet</a> ou un petit coup de main le jour même, ça compte!</p>
+</section>
+<section class="card" id="concours">
+<h2>Concours de mini-cupcakes</h2>
+<p>Envie de participer au concours? Préparez <strong>12 mini-cupcakes</strong>. Oui, des minis! Le formulaire d’inscription au concours sera ajouté ici dès qu’il sera prêt.</p>
+<p>On aimerait avoir le plus d’options véganes possible, sans en faire une obligation. Si vos cupcakes ne sont pas végans, ils doivent être <strong>sans arachides ni noix, ou sans gluten</strong>. S’ils sont végans, indiquez s’ils sont aussi sans arachides ni noix. Dans tous les cas, merci de fournir la liste des ingrédients et de signaler les traces possibles d’allergènes.</p>
+</section>
+<section class="card" id="coupons">
+<h2>Deux types de coupons</h2>
+<p>Vous avez été nombreux à nous demander une option sans desserts. Voici les deux types de coupons qu’on proposera :</p>
+<ul>
+<li><strong>Coupons tout accès :</strong> pour les activités, les articles en vente, la nourriture et les boissons, desserts compris.</li>
+<li><strong>Coupons sans desserts :</strong> pour les mêmes activités et articles, ainsi que les fruits, la pizza, les boissons et les autres aliments, à l’exception des desserts.</li>
+</ul>
+<p>Les ventes en ligne du bazar se feront dans la boutique de la Fondation. Le lien et les détails suivront.</p>
+</section>
+<section class="card" id="budget">
+<h2>Combien prévoir?</h2>
+<ul>
+<li><strong>À 1 $ :</strong> petites trouvailles, fruits, jus et lait.</li>
+<li><strong>Jusqu’à 10 $ :</strong> confitures maison, boîtes de biscuits et tasses faites à la main.</li>
+<li><strong>Jusqu’à 20 $ :</strong> quelques articles particulièrement beaux.</li>
+</ul>
+<p>À titre indicatif, on suggère <strong>10 $ pour les pâtisseries</strong> (un peu plus si vous faites confiance à votre enfant pour partager ou si vous lui donnez la mission de rapporter une grosse boîte de biscuits!) et <strong>20 à 30 $ pour les articles et les activités</strong>. Ce ne sont pas des minimums. Vous préférez donner moins à votre enfant? Allez-y. Même sans faire d’achat, venez nous rejoindre!</p>
+<p>On essaie de trouver le bon équilibre : amasser des fonds pour la bibliothèque, garder le bazar accessible et aider les enfants à comprendre ce que vaut l’argent. Eux, ils voulaient que tout soit gratuit. On aimait l’idée… mais ça n’aurait pas donné grand-chose à la bibliothèque!</p>
+<p class="note">Si le coût risque d’empêcher votre enfant ou votre famille de participer, parlez-nous-en en privé, de la façon qui vous convient : par l’OPP, le comité JEDI, la Fondation, ou directement à Ana ou à Leigh. On veut que tout le monde puisse en profiter et qu’on se souvienne de ce bazar pour les bonnes raisons.</p>
+</section>
+<section class="card"><h2>Le coin des créateurs</h2><p>Matériel recherché, prêts et dons, idées de créations et les patates en liberté!</p><p><a href="./createurs/">Découvrir le coin des créateurs →</a></p></section>
+<form id="bazarForm">
+<section class="card"><h2>Donner un coup de main</h2><p>Dites-nous simplement ce qui vous intéresse. Ce formulaire sert à recueillir les manifestations d’intérêt, sans vous engager à un horaire précis.</p></section>
 <section class="card"><h2>Vos coordonnées</h2><div class="grid"><label>Votre nom<input name="name" required autocomplete="name"></label><label>Votre courriel<input name="email" type="email" required autocomplete="email"></label></div></section>
 <section class="card"><h2>Comment aimeriez-vous participer?</h2><p class="hint">Cochez tout ce qui pourrait vous intéresser.</p><div class="checks">
 <label><input type="checkbox" name="interests" value="Ateliers de création à l’école"><span><strong>Animer des ateliers de création à l’école</strong>Créer avec les élèves, pendant les périodes d’ateliers, des choses qui pourraient être vendues au bazar.</span></label>
